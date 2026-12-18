@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cspgap"
+version = "0.1.0"
+description = "Replay W3C CSP Level 3 directive fallback chains, delivery rules, and bypass traps offline"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "Rashed Hasan"}
+]
+keywords = ["csp", "content-security-policy", "security", "web-security", "linter", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+
+[project.scripts]
+cspgap = "cspgap.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cspgap*"]
